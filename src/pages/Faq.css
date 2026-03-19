@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.faq-bg {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.faq-bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  filter: brightness(40%);
+}
+.faq-bg h1 {
+  font-family: "Tinos", serif;
+  color: white;
+  font-size: 5rem;
+  font-weight: 100;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.questions {
+  width: 100vw;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 3rem;
+  gap: 1rem;
+}
+.ques-card {
+  width: 48%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+.ques-card h2 {
+  font-size: 2rem;
+  font-family: "Tinos", serif;
+  font-weight: 100;
+  color: rgb(48, 47, 47);
+}
+
+@media (max-width: 1024px) {
+  .faq-bg {
+    height: 60vh;
+  }
+  .faq-bg h1 {
+    font-size: 3.5rem;
+  }
+  .questions {
+    padding: 2rem 1.5rem;
+    gap: 0.5rem;
+  }
+  .ques-card {
+    width: 95%;
+    margin: 0 auto 1.5rem auto;
+    height: auto;
+  }
+  .ques-card h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .faq-bg {
+    height: 40vh;
+  }
+  .faq-bg h1 {
+    font-size: 2.5rem;
+  }
+
+  .questions {
+    padding: 1rem;
+  }
+  .ques-card {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  .ques-card h2 {
+    font-size: 1.4rem;
+  }
+}

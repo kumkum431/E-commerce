@@ -1,0 +1,731 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+
+.lds-ring,
+.lds-ring div {
+  box-sizing: border-box;
+}
+.lds-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height: 80px;
+}
+.lds-ring div {
+  box-sizing: border-box;
+  display: block;
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  margin: 8px;
+  border: 8px solid currentColor;
+  border-radius: 50%;
+  animation: lds-ring 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  border-color: currentColor transparent transparent transparent;
+}
+.lds-ring div:nth-child(1) {
+  animation-delay: -0.45s;
+}
+.lds-ring div:nth-child(2) {
+  animation-delay: -0.3s;
+}
+.lds-ring div:nth-child(3) {
+  animation-delay: -0.15s;
+}
+@keyframes lds-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.content img {
+  width: 120px;
+  margin-bottom: 1rem;
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  font-family: "Tinos", serif;
+  font-weight: 500;
+}
+
+.content p {
+  max-width: 650px;
+  margin: 0 auto 2rem;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.content button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border: 2px solid #8b1a1a;
+  border-radius: 30px;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.content button:hover {
+  background: #8b1a1a;
+  transform: scale(1.05);
+}
+
+.home-about {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: sans-serif;
+}
+.left-about {
+  padding-left: 2rem;
+  width: 30%;
+  font-weight: 400;
+  color: #8b1a1a;
+}
+.right-about {
+  font-size: 3rem;
+  width: 70%;
+  font-weight: 100;
+  color: rgb(60, 60, 60);
+}
+
+.gallery {
+  margin-top: 7rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+.gallery img {
+  height: 450px;
+  width: 240px;
+  object-fit: cover;
+}
+.down {
+  padding-top: 4rem;
+}
+
+.home-products {
+  margin-top: 6rem;
+  position: relative;
+  padding-top: 12rem;
+  background-color: rgb(0, 0, 0);
+}
+.product-grid {
+  height: 28rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 1rem;
+  gap: 1rem;
+  width: 100%;
+}
+.product-heading {
+  background-color: white;
+  position: absolute;
+  top: 0;
+  text-align: center;
+  font-weight: 100;
+  border-radius: 0 0 10rem 10rem;
+  z-index: 1;
+  height: 10rem;
+  width: 100%;
+}
+.product-heading h1 {
+  font-family: "Alex Brush", cursive;
+  font-size: 5rem;
+}
+.product-heading p {
+  font-size: 1.2rem;
+}
+.product-link {
+  padding-bottom: 1rem;
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5rem;
+  background: linear-gradient(to top, rgb(74, 74, 74), rgb(0, 0, 0));
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+}
+.product-card h3 {
+  color: white;
+}
+.product-card p {
+  color: rgb(180, 180, 180);
+}
+
+.product-card img {
+  margin-bottom: 2rem;
+  width: 5rem;
+  height: 15rem;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgb(17, 17, 17);
+  margin-bottom: 0.5rem;
+}
+
+/* Explore */
+.explore {
+  background-color: black;
+  display: flex;
+  color: #fff;
+  width: 100%;
+  justify-content: space-between;
+  padding-top: 6rem;
+  height: 40rem;
+}
+.left-explore {
+  width: 50%;
+  padding-left: 2rem;
+}
+.left-explore p {
+  margin-bottom: 5rem;
+  font-size: 1.2rem;
+  color: rgb(184, 182, 182);
+}
+.left-explore h1 {
+  font-weight: 100;
+  font-size: 3rem;
+}
+.right-explore {
+  width: 40%;
+  height: 100%;
+  position: relative;
+  text-align: end;
+}
+.right-explore img {
+  width: 80%;
+  height: 30rem;
+  object-fit: cover;
+}
+.right-explore p {
+  position: absolute;
+  right: 3rem;
+  bottom: 25rem;
+  transform: rotate(-30deg);
+  font-family: "Alex Brush", cursive;
+  font-size: 4rem;
+  color: white;
+}
+
+.glass {
+  background-color: black;
+}
+.wine-showcase {
+  background-color: #fff;
+  padding: 80px 0;
+  text-align: center;
+  border-radius: 9rem 9rem 0 0;
+}
+.main-headline {
+  font-family: "Alex Brush", cursive;
+  font-weight: 400;
+  font-size: 3.6em;
+  color: #333;
+  margin-bottom: 60px;
+  line-height: 1.2;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+}
+.content-columns {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+.column {
+  flex: 1;
+  padding: 0 30px;
+  z-index: 1;
+}
+.column h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.column p {
+  font-size: 1.1rem;
+}
+.left-text {
+  text-align: right;
+  padding-right: 180px;
+}
+.right-text {
+  text-align: left;
+  padding-left: 180px;
+}
+.center-image {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  z-index: 2;
+  pointer-events: none;
+  padding-bottom: 2rem;
+}
+.center-image img {
+  max-width: 100%;
+  height: 25rem;
+  display: block;
+}
+
+.benefits {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+}
+.left-img {
+  width: 40%;
+}
+.left-img img {
+  width: 100%;
+  height: 100%;
+  max-height: 37rem;
+  object-fit: cover;
+}
+.side {
+  width: 70%;
+}
+.side-heading {
+  text-align: end;
+}
+#benefit-p {
+  font-size: 2.5rem;
+  font-family: "Anaheim", sans-serif;
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+.side-heading p {
+  font-size: 1.1rem;
+  font-family: sans-serif;
+  margin-bottom: 2rem;
+  font-weight: 100;
+}
+.three-text {
+  padding-top: 2.2rem;
+  background-color: black;
+  border-radius: 0 50% 0 0;
+  color: white;
+}
+.three-text h1 {
+  font-family: "Anaheim", sans-serif;
+  font-weight: 300;
+  margin-bottom: 6px;
+}
+.three-text .one {
+  padding-left: 2.7rem;
+  margin-bottom: 2rem;
+  width: 80%;
+}
+.three-text .two {
+  padding-left: 6rem;
+  margin-bottom: 2rem;
+  width: 80%;
+}
+.three-text .three {
+  padding-left: 9rem;
+  padding-bottom: 1.1rem;
+}
+.black-box {
+  width: 100%;
+  height: 4rem;
+  background-color: black;
+}
+
+.newsletter {
+  color: white;
+  text-align: center;
+  background: url("../assets/footer-comm.jpg") center/cover no-repeat;
+}
+.newsletter .overlay {
+  background: rgba(0, 0, 0, 0.546);
+  min-height: 50vh;
+  padding: 8rem;
+}
+.newsletter h2 {
+  font-size: 3rem;
+  font-family: "Alex Brush", cursive;
+  margin-bottom: 20px;
+  font-weight: 200;
+}
+.newsletter .highlight {
+  color: #d4af37;
+}
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.newsletter-form input {
+  padding: 10px;
+  border: none;
+  border-bottom: 1px solid rgb(111, 108, 108);
+  width: 20rem;
+  background: transparent;
+}
+input::placeholder {
+  color: gray;
+  font-size: 1rem;
+}
+.newsletter-form button {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Media Queries */
+
+@media (max-width: 1024px) {
+  .content h1 {
+    font-size: 2.5rem;
+  }
+
+  .content p {
+    font-size: 1.1rem;
+  }
+
+  .home-about {
+    flex-direction: column;
+    padding: 0 2rem;
+  }
+
+  .left-about,
+  .right-about {
+    width: 100%;
+  }
+
+  .right-about {
+    font-size: 2.5rem;
+    margin-top: 2rem;
+  }
+
+  .gallery {
+    justify-content: center;
+  }
+
+  .gallery img {
+    height: 350px;
+    width: 200px;
+  }
+
+  .product-grid {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .product-link {
+    width: 45%;
+  }
+
+  .explore {
+    flex-direction: column;
+    height: auto;
+    padding: 4rem 2rem;
+  }
+
+  .left-explore,
+  .right-explore {
+    width: 100%;
+  }
+
+  .right-explore {
+    margin-top: 3rem;
+    text-align: center;
+  }
+
+  .right-explore img {
+    width: 60%;
+    height: auto;
+  }
+
+  .right-explore p {
+    position: static;
+    transform: none;
+    margin-bottom: 1rem;
+  }
+
+  .wine-showcase {
+    padding: 60px 20px;
+  }
+
+  .main-headline {
+    font-size: 2.8em;
+    margin-bottom: 40px;
+  }
+
+  .content-columns {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .left-text,
+  .right-text {
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .center-image {
+    position: static;
+    transform: none;
+    width: 250px;
+    margin: 2rem auto;
+    order: -1;
+  }
+
+  .column {
+    padding: 0 20px;
+  }
+
+  .benefits {
+    height: auto;
+  }
+
+  .left-img,
+  .side {
+    width: 100%;
+  }
+
+  .left-img img {
+    height: 300px;
+    max-height: none;
+  }
+
+  .three-text {
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    height: 360px;
+  }
+
+  .three-text .one,
+  .three-text .two,
+  .three-text .three {
+    padding-left: 0;
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+  .three-text h1 {
+    font-size: 1.1rem;
+  }
+  .three-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .content h1 {
+    font-size: 2rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+
+  .content img {
+    width: 100px;
+  }
+
+  .right-about {
+    font-size: 2rem;
+  }
+
+  .gallery img {
+    height: 300px;
+    width: 180px;
+  }
+
+  .product-heading h1 {
+    font-size: 3.5rem;
+  }
+
+  .product-heading p {
+    font-size: 1rem;
+  }
+
+  .product-grid {
+    padding-top: 1rem;
+  }
+
+  .product-link {
+    width: 100%;
+  }
+
+  .wine-showcase {
+    padding: 40px 15px;
+    border-radius: 3rem 3rem 0 0;
+  }
+
+  .main-headline {
+    font-size: 2em;
+    margin-bottom: 25px;
+    padding: 0 10px;
+  }
+
+  .center-image img {
+    height: 16rem;
+  }
+
+  .left-img img {
+    height: 250px;
+  }
+
+  #benefit-p {
+    font-size: 1.2rem;
+  }
+  .three-text {
+    height: 450px;
+  }
+  .three-text h1 {
+    font-size: 1.1rem;
+  }
+  .three-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .content h1 {
+    font-size: 1.5rem;
+  }
+
+  .content p {
+    font-size: 0.9rem;
+  }
+
+  .content img {
+    width: 80px;
+  }
+
+  .content button {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .left-about {
+    padding-left: 1rem;
+  }
+
+  .right-about {
+    font-size: 1.5rem;
+    padding: 0 1rem;
+  }
+
+  .gallery img {
+    height: 250px;
+    width: 150px;
+  }
+
+  .product-heading {
+    height: 8rem;
+    border-radius: 0 0 5rem 5rem;
+  }
+
+  .product-heading h1 {
+    font-size: 2.5rem;
+  }
+
+  .explore {
+    padding: 2rem 1rem;
+  }
+
+  .left-explore h1 {
+    font-size: 2rem;
+  }
+
+  .right-explore img {
+    height: 20rem;
+    width: 80%;
+  }
+
+  .wine-showcase {
+    border-radius: 1.5rem 1.5rem 0 0;
+  }
+
+  .main-headline {
+    font-size: 1.4em;
+  }
+
+  .column h2 {
+    font-size: 1rem;
+  }
+
+  .center-image img {
+    height: 11rem;
+  }
+
+  .left-img img {
+    height: 180px;
+  }
+
+  #benefit-p {
+    font-size: 1rem;
+  }
+  .three-text {
+    border-radius: 0 0 0 0;
+    padding: 0;
+  }
+  .three-text h1 {
+    font-size: 15px;
+  }
+  .three-text p {
+    font-size: 10px;
+  }
+  .newsletter h2 {
+    font-size: 2rem;
+  }
+}

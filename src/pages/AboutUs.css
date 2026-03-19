@@ -1,0 +1,441 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.about-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.about-container img {
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  filter: brightness(40%);
+}
+
+.about {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+.about h1 {
+  font-family: "Tinos", serif;
+  font-size: 4rem;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+.about p {
+  font-size: 1.2rem;
+}
+.black-ol {
+  background-color: black;
+}
+.overlap {
+  border-radius: 12rem 12rem 0 0;
+  display: flex;
+  padding: 0 2rem;
+  justify-content: space-between;
+  background-color: white;
+}
+.ol-one img {
+  position: relative;
+  bottom: 8rem;
+  height: 50rem;
+  width: 40rem;
+}
+.ol-two {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  padding: 0 2rem;
+}
+.ol-two img {
+  height: 15rem;
+  width: 20rem;
+  position: relative;
+  bottom: 5rem;
+}
+.ol-side-div {
+  padding-left: 3rem;
+}
+.ol-side-div h1 {
+  font-size: 3.5rem;
+  font-family: "Tinos", serif;
+  font-weight: 200;
+  margin-bottom: 2rem;
+}
+.ol-side-div p {
+  font-family: sans-serif;
+}
+.ab-wine-showcase {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.ab-main-headline {
+  font-family: "Alex Brush", cursive;
+  font-weight: 400;
+  font-size: 3.6em;
+  color: #333;
+  margin-bottom: 60px;
+  line-height: 1.2;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+}
+
+.ab-content-columns {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.ab-column {
+  flex: 1;
+  padding: 0 30px;
+  z-index: 1;
+}
+.ab-column h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.ab-column p {
+  font-size: 1.1rem;
+}
+.ab-left-text {
+  text-align: right;
+  padding-right: 180px;
+}
+
+.ab-right-text {
+  text-align: left;
+  padding-left: 180px;
+}
+
+.ab-center-image {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  z-index: 2;
+  pointer-events: none;
+  padding-bottom: 2rem;
+}
+
+.ab-center-image img {
+  max-width: 100%;
+  height: 25rem;
+  display: block;
+}
+.about-about {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: sans-serif;
+  background-color: black;
+  padding: 5rem 5rem 8rem 5rem;
+}
+.about-left-about {
+  padding-left: 2rem;
+  width: 30%;
+  font-weight: 100;
+  color: #9e9c9c;
+}
+.about-right-about {
+  font-size: 3rem;
+  width: 70%;
+  font-weight: 100;
+  color: rgb(255, 255, 255);
+  font-family: "Tinos", serif;
+}
+.about-foot {
+  width: 100%;
+  height: 25rem;
+}
+.about-foot video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Media Queries */
+
+@media (max-width: 1024px) {
+  .about h1 {
+    font-size: 3rem;
+  }
+
+  .about p {
+    font-size: 1.1rem;
+    padding: 0 2rem;
+  }
+
+  .overlap {
+    border-radius: 8rem 8rem 0 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+  }
+
+  .ol-one img {
+    bottom: 4rem;
+    height: 40rem;
+    width: 30rem;
+  }
+
+  .ol-two {
+    align-items: center;
+    padding: 2rem 0;
+  }
+
+  .ol-two img {
+    bottom: 2rem;
+    height: 12rem;
+    width: 18rem;
+  }
+
+  .ol-side-div {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .ol-side-div h1 {
+    font-size: 2.8rem;
+  }
+
+  .ab-main-headline {
+    font-size: 3em;
+    margin-bottom: 40px;
+  }
+
+  .ab-content-columns {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .ab-left-text,
+  .ab-right-text {
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .ab-center-image {
+    position: static;
+    transform: none;
+    width: 250px;
+    margin: 2rem auto;
+    order: -1;
+  }
+
+  .ab-column {
+    padding: 0 20px;
+  }
+
+  .about-about {
+    flex-direction: column;
+    padding: 3rem 2rem 5rem 2rem;
+  }
+
+  .about-left-about,
+  .about-right-about {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .about-right-about {
+    font-size: 2.5rem;
+    margin-top: 2rem;
+  }
+
+  .about-foot {
+    height: 20rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about h1 {
+    font-size: 2.5rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+    padding: 0 1.5rem;
+  }
+
+  .overlap {
+    border-radius: 5rem 5rem 0 0;
+    padding: 1.5rem;
+  }
+
+  .ol-one img {
+    bottom: 2rem;
+    height: 30rem;
+    width: 22rem;
+  }
+
+  .ol-two img {
+    bottom: 1rem;
+    height: 10rem;
+    width: 15rem;
+  }
+
+  .ol-side-div h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ol-side-div p {
+    font-size: 0.95rem;
+  }
+
+  .ab-main-headline {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    padding: 0 10px;
+  }
+
+  .ab-content-columns {
+    gap: 2rem;
+  }
+
+  .ab-column h2 {
+    font-size: 1.5rem;
+  }
+
+  .ab-column p {
+    font-size: 1rem;
+  }
+
+  .ab-center-image {
+    width: 200px;
+  }
+
+  .ab-center-image img {
+    height: 20rem;
+  }
+
+  .about-about {
+    padding: 2.5rem 1.5rem 4rem 1.5rem;
+  }
+
+  .about-right-about {
+    font-size: 2rem;
+  }
+
+  .about-foot {
+    height: 18rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about h1 {
+    font-size: 1.8rem;
+  }
+
+  .about p {
+    font-size: 0.9rem;
+    padding: 0 1rem;
+  }
+
+  .overlap {
+    border-radius: 3rem 3rem 0 0;
+    padding: 1rem;
+  }
+
+  .ol-one img {
+    bottom: 1rem;
+    height: 22rem;
+    width: 16rem;
+  }
+
+  .ol-two {
+    padding: 1rem 0;
+  }
+
+  .ol-two img {
+    bottom: 0.5rem;
+    height: 8rem;
+    width: 12rem;
+  }
+
+  .ol-side-div h1 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+
+  .ol-side-div p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .ab-main-headline {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    padding: 0 5px;
+  }
+
+  .ab-content-columns {
+    gap: 1.5rem;
+    padding: 0 10px;
+  }
+
+  .ab-column {
+    padding: 0 10px;
+  }
+
+  .ab-column h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .ab-column p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .ab-center-image {
+    width: 150px;
+    margin: 1.5rem auto;
+  }
+
+  .ab-center-image img {
+    height: 15rem;
+  }
+
+  .about-about {
+    padding: 2rem 1rem 3rem 1rem;
+    margin-top: 3rem;
+  }
+
+  .about-left-about {
+    font-size: 0.9rem;
+  }
+
+  .about-right-about {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .about-foot {
+    height: 15rem;
+  }
+}

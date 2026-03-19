@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.testimonial-bg {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.testimonial-bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  filter: brightness(30%);
+}
+
+.testi-head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+  padding: 0 1rem;
+}
+.testi-head h1 {
+  font-family: "Tinos", serif;
+  font-size: 4rem;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+.testi-head p {
+  font-size: 1.2rem;
+}
+
+.testimonials {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: 4rem 2rem 2rem 2rem;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 1.5rem;
+}
+.testi-card {
+  border-radius: 8px;
+  background-color: rgb(232, 181, 116);
+  padding: 1.2rem;
+  width: 31%;
+  text-align: center;
+}
+.testi-card p {
+  font-family: "Parisienne";
+  margin-bottom: 1rem;
+}
+.testi-card h2 {
+  font-family: "Anaheim";
+  font-weight: 100;
+  margin-bottom: 1rem;
+}
+.testi-card h4 {
+  font-family: sans-serif;
+  font-weight: 400;
+}
+
+@media (max-width: 1024px) {
+  .testimonial-bg {
+    height: 50vh;
+  }
+  .testi-head h1 {
+    font-size: 3rem;
+  }
+  .testi-head p {
+    font-size: 1.1rem;
+  }
+
+  .testimonials {
+    padding: 2rem 1.5rem;
+  }
+  .testi-card {
+    width: 48%;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonial-bg {
+    height: 35vh;
+  }
+  .testi-head h1 {
+    font-size: 2.5rem;
+  }
+  .testi-head p {
+    font-size: 1rem;
+  }
+
+  .testimonials {
+    padding: 1rem;
+  }
+  .testi-card {
+    width: 90%;
+    margin: 0 auto 1.5rem auto;
+  }
+  .testi-card p,
+  .testi-card h2,
+  .testi-card h4 {
+    font-size: 0.95rem;
+  }
+}

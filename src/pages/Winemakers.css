@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.maker-main {
+  height: 80vh;
+  position: relative;
+  border-radius: 0 0 12rem 12rem;
+  overflow: hidden;
+}
+.maker-main img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(45%);
+}
+.maker-main-head {
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  color: white;
+  font-size: 2rem;
+  transform: translateY(-50%);
+}
+.maker-main-head h1 {
+  font-weight: 100;
+}
+
+.winemaker-about {
+  height: 70vh;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+}
+.left-maker-about {
+  width: 30%;
+  font-size: 1.2rem;
+}
+.right-maker-about {
+  width: 60%;
+}
+.right-maker-about h1 {
+  font-size: 3rem;
+  font-family: Anaheim, cursive;
+  font-weight: 100;
+}
+
+.winemaker-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+.maker-card {
+  height: 35rem;
+  width: 20rem;
+  margin-bottom: 2rem;
+}
+.maker-card img {
+  width: 100%;
+  height: 25rem;
+  object-fit: cover;
+  margin-bottom: 2rem;
+}
+.maker-card h2 {
+  font-family: Anaheim, cursive;
+  font-weight: 100;
+  margin-bottom: 1rem;
+}
+.maker-card p {
+  color: rgb(66, 66, 66);
+}
+
+@media (max-width: 1024px) {
+  .maker-main {
+    border-radius: 0 0 6rem 6rem;
+    height: 60vh;
+  }
+  .maker-main-head {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 1.8rem;
+    width: 80%;
+  }
+
+  .winemaker-about {
+    flex-direction: column;
+    height: auto;
+    padding: 2rem 1.5rem;
+  }
+  .left-maker-about {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+  }
+  .right-maker-about {
+    width: 100%;
+  }
+  .right-maker-about h1 {
+    font-size: 2.5rem;
+  }
+
+  .winemaker-card {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  .maker-card {
+    width: 45%;
+    height: auto;
+  }
+  .maker-card img {
+    height: 20rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .maker-main {
+    border-radius: 0 0 3rem 3rem;
+    height: 40vh;
+  }
+  .maker-main-head {
+    font-size: 1.5rem;
+  }
+
+  .left-maker-about {
+    font-size: 1rem;
+  }
+  .right-maker-about h1 {
+    font-size: 2rem;
+  }
+
+  .winemaker-card {
+    padding: 1rem;
+  }
+  .maker-card {
+    width: 90%;
+    height: auto;
+    margin-bottom: 2.5rem;
+  }
+  .maker-card img {
+    height: 18rem;
+  }
+  .maker-card h2 {
+    font-size: 1.5rem;
+  }
+}

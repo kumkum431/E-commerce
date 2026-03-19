@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.empty {
+  background: url(../assets/shopdetails/barrels.jpg) center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  color: white;
+}
+.empty h2 {
+  font-size: 3.5rem;
+  font-weight: 100;
+  font-family: "Parisienne";
+}
+.cart-container {
+  width: 100vw;
+  padding: 4rem;
+}
+.cart-container h2 {
+  display: flex;
+  font-size: 3rem;
+  align-items: center;
+  justify-content: center;
+  font-family: "Parisienne";
+  margin-bottom: 3rem;
+}
+
+.cart-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 2rem;
+}
+.cart-details {
+  width: 50%;
+  font-family: "Anaheim";
+}
+
+.cart-details h3 {
+  font-size: 3rem;
+  font-weight: 100;
+}
+.cart-details p {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.quantity-control {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-control button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  margin-top: 1rem;
+  background: rgb(172, 37, 68);
+  color: white;
+  border: none;
+  padding: 8px 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.remove-btn:hover {
+  background-color: rgb(149, 24, 53);
+}
+.total {
+  font-family: "Anaheim";
+  font-size: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .empty {
+    height: 60vh;
+  }
+  .empty h2 {
+    font-size: 2.5rem;
+  }
+
+  .cart-container {
+    padding: 2rem;
+  }
+  .cart-container h2 {
+    font-size: 2.5rem;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cart-details {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .cart-details h3 {
+    font-size: 2rem;
+  }
+  .cart-details p {
+    font-size: 1.1rem;
+  }
+
+  .total {
+    font-size: 1.5rem;
+    align-self: flex-end;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .empty {
+    height: 40vh;
+  }
+  .empty h2 {
+    font-size: 1.8rem;
+  }
+
+  .cart-container {
+    padding: 1rem;
+  }
+  .cart-container h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .cart-item {
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .cart-details h3 {
+    font-size: 1.5rem;
+  }
+  .cart-details p {
+    font-size: 1rem;
+  }
+
+  .quantity-control {
+    margin-top: 0.5rem;
+  }
+  .remove-btn {
+    padding: 6px 0.8rem;
+    font-size: 0.9rem;
+  }
+  .total {
+    font-size: 1.2rem;
+  }
+}

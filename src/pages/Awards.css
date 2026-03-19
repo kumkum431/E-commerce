@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap");
+
+.awards-container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 0 0 12rem 12rem;
+  overflow: hidden;
+}
+
+.awards-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  filter: brightness(40%);
+}
+
+.award-head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+.award-head h1 {
+  font-family: "Tinos", serif;
+  font-size: 4rem;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+
+.awards-main {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  padding: 8rem 2rem 5rem 2rem;
+}
+.awards {
+  width: 40%;
+  font-size: 1.2rem;
+  color: maroon;
+}
+.about-awards {
+  width: 80%;
+}
+.about-awards h1 {
+  font-family: "Tinos", cursive;
+  font-size: 2.5rem;
+  color: rgb(47, 47, 47);
+  font-weight: 100;
+}
+
+.awards-card {
+  padding-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.award-card {
+  padding: 1rem;
+  width: 50%;
+  height: 10rem;
+  margin-bottom: 2rem;
+}
+.award-card h1 {
+  font-family: "Parisienne", cursive;
+}
+.award-card h3 {
+  font-family: "Tinos", cursive;
+  font-weight: 100;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+.award-card p {
+  font-size: 1.1rem;
+  font-family: sans-serif;
+  color: rgb(83, 82, 82);
+}
+
+@media (max-width: 1024px) {
+  .awards-container {
+    height: 50vh;
+    border-radius: 0 0 6rem 6rem;
+  }
+  .award-head h1 {
+    font-size: 3rem;
+  }
+
+  .awards-main {
+    flex-direction: column;
+    padding: 4rem 1.5rem;
+  }
+  .awards,
+  .about-awards {
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+  .awards {
+    font-size: 1.1rem;
+  }
+  .about-awards h1 {
+    font-size: 2rem;
+  }
+
+  .awards-card {
+    padding: 1rem 0;
+  }
+  .award-card {
+    width: 90%;
+    height: auto;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .awards-container {
+    height: 40vh;
+    border-radius: 0 0 3rem 3rem;
+  }
+  .award-head h1 {
+    font-size: 2.2rem;
+  }
+
+  .awards-main {
+    padding: 2rem 1rem;
+  }
+  .awards {
+    font-size: 1rem;
+  }
+  .about-awards h1 {
+    font-size: 1.6rem;
+  }
+
+  .award-card {
+    width: 95%;
+    padding: 0.5rem;
+  }
+  .award-card h3 {
+    font-size: 1.1rem;
+  }
+  .award-card p {
+    font-size: 0.95rem;
+  }
+}
